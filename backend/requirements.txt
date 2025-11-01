@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+python-dotenv
+boto3
+pytest
+httpx
+pytest-asyncio
+
+celery[redis]
+redis
+apscheduler
+python-dateutil
